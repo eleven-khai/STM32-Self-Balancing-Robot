@@ -2,11 +2,12 @@
 
 Embedded firmware for a two-wheel self-balancing vehicle based on the STM32F411CEU6. The design combines IMU-based attitude estimation, encoder feedback, cascaded PID control and wireless commands on a FreeRTOS-based platform.
 
-**Project status:** physical prototype and track demonstration recorded. The firmware snapshot in this repository has not been independently rebuilt or validated against the exact hardware revision shown in the video.
+**Project status:** physical prototype with indoor and track demonstrations recorded. The firmware snapshot in this repository has not been independently rebuilt or validated against the exact hardware revision shown in the videos.
 
 ## Hardware demonstration
 
-[Watch or download the track demonstration (MP4, 12 seconds)](media/hardware-demo.mp4)
+- [Indoor robot demonstration (MP4, 41 seconds)](media/indoor-demo.mp4)
+- [Track demonstration (MP4, 42 seconds)](media/track-demo.mp4)
 
 ## Technical highlights
 
