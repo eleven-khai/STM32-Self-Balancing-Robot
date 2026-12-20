@@ -1,0 +1,19 @@
+# Local build products
+/build/
+/cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+compile_commands.json
+*.elf
+*.hex
+*.bin
+*.map
+*.o
+*.obj
+*.exe
+*.d
+# Local editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
